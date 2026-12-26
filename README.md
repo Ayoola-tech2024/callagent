@@ -1,6 +1,8 @@
 # CallAgent 🚀
 > Universal Local Agent-to-Agent (A2A) MCP Bridge
 
+[![Ayoola-tech2024/callagent MCP server](https://glama.ai/mcp/servers/Ayoola-tech2024/callagent/badges/score.svg)](https://glama.ai/mcp/servers/Ayoola-tech2024/callagent)
+
 `callagent` is a lightweight, zero-config MCP server that bridges desktop AI agents. It enables **Antigravity**, **Claude Desktop**, **Cursor**, or any MCP-compatible environment to delegate coding tasks, run terminal execution, and review work through other local CLI agents (**OpenCode**, **Antigravity CLI / agy**, and **Claude Code**) without manual clipboard copy-pasting.
 
 ---
